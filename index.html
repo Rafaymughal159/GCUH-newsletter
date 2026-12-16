@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -374,6 +374,35 @@
     text-transform: uppercase;
     letter-spacing: 0.03em;
   }
+  .faculty-featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+  .faculty-featured-card {
+    background: var(--cream);
+    border: 1px solid var(--gold);
+    display: flex;
+    flex-direction: column;
+  }
+  .faculty-featured-card__image {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+  .faculty-featured-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .faculty-featured-card__body {
+    padding: 14px;
+    font-size: 14px;
+    color: var(--ink);
+  }
+  .faculty-featured-card__body p {
+    margin: 0;
+  }
   .faculty-gallery-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -394,6 +423,7 @@
     object-fit: cover;
   }
   @media (max-width: 768px) {
+    .faculty-featured-grid { grid-template-columns: 1fr; }
     .faculty-gallery-grid { grid-template-columns: repeat(2, 1fr); }
     .faculty-gallery-section { margin: 28px 20px 0; }
   }
@@ -767,53 +797,604 @@
   <!-- ============ FACULTY MEETINGS & ACTIVITIES GALLERY ============ -->
   <div class="faculty-gallery-section">
     <h3 class="faculty-gallery-title">Faculty Meetings &amp; Activities</h3>
-    <div class="faculty-gallery-grid">
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/1.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/2.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/3.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/4.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/5.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/6.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/7.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/8.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/569494329_1296180978976871_3424844640001877016_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/571149254_1296180588976910_5434232113709923251_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/571230328_1296181145643521_8596249742309702596_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/571270103_1296181015643534_2601656464475770158_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/571691434_1296181048976864_155222016132466464_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/571826099_1296180892310213_4480821809827309760_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/573047744_1296180898976879_5500683590417662593_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/573082709_1296181018976867_8078111414388163267_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/573280711_1296181042310198_2574724032952188291_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/581916037_1310276304234005_4415120182013659464_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/581931777_1310276230900679_6232870509367682268_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/581931860_1310276174234018_4997195379928022673_n%20%281%29.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/581931860_1310276174234018_4997195379928022673_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/581934403_1310276237567345_6723960836323386239_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/581935884_1310276270900675_7388639542615792454_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/582413262_1310276264234009_517476463526332798_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/588710942_1319811823280453_6064021781813543145_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/588902459_1319812276613741_3579885793561512791_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/588959203_1319812336613735_5569371409049206103_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/590237298_1319812303280405_18659044508602696_n.jpg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.09%20AM%20%281%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.09%20AM.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.10%20AM%20%281%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.10%20AM%20%282%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.10%20AM.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.11%20AM%20%281%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.11%20AM.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.52%20PM%20%282%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.53%20PM%20%282%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.53%20PM.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.54%20PM%20%281%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.54%20PM.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.55%20PM.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.56%20PM%20%281%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.56%20PM.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.57%20PM%20%282%29.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.57%20PM.jpeg" alt="Faculty Meeting"></div>
-      <div class="faculty-gallery-item"><img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.58%20PM.jpeg" alt="Faculty Meeting"></div>
+    
+    <!-- All faculty meetings & activities with descriptions -->
+    <div class="faculty-featured-grid">
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/1.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p>Students and faculty members from the Department of Education, GC University Hyderabad, visited the Institute of Business Management (IoBM), Karachi, to gain academic exposure and familiarise themselves with its educational environment and facilities.
+The visit was led by Prof. Dr Amjad Ali Arain, Dean of the Faculty of Social Sciences. IoBM Rector Prof. Dr Tariq Rahim Soomro welcomed the visiting faculty members and students.</p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/2.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p>Students and faculty members from the Department of Education, GC University Hyderabad, visited the Institute of Business Management (IoBM), Karachi, to gain academic exposure and familiarise themselves with its educational environment and facilities.
+The visit was led by Prof. Dr Amjad Ali Arain, Dean of the Faculty of Social Sciences. IoBM Rector Prof. Dr Tariq Rahim Soomro welcomed the visiting faculty members and students.</p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/4.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p>Students and faculty members from the Department of Education, GC University Hyderabad, visited the Institute of Business Management (IoBM), Karachi, to gain academic exposure and familiarise themselves with its educational environment and facilities.
+The visit was led by Prof. Dr Amjad Ali Arain, Dean of the Faculty of Social Sciences. IoBM Rector Prof. Dr Tariq Rahim Soomro welcomed the visiting faculty members and students.</p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/5.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p>𝟔𝐓𝐇 𝐁𝐎𝐀𝐑𝐃 𝐎𝐅 𝐅𝐀𝐂𝐔𝐋𝐓𝐘 𝐌𝐄𝐄𝐓𝐈𝐍𝐆 𝐎𝐅 𝐒𝐎𝐂𝐈𝐀𝐋 𝐒𝐂𝐈𝐄𝐍𝐂𝐄𝐒</p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/6.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p>𝟔𝐓𝐇 𝐁𝐎𝐀𝐑𝐃 𝐎𝐅 𝐅𝐀𝐂𝐔𝐋𝐓𝐘 𝐌𝐄𝐄𝐓𝐈𝐍𝐆 𝐎𝐅 𝐒𝐎𝐂𝐈𝐀𝐋 𝐒𝐂𝐈𝐄𝐍𝐂𝐄𝐒</p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/7.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p>𝟔𝐓𝐇 𝐁𝐎𝐀𝐑𝐃 𝐎𝐅 𝐅𝐀𝐂𝐔𝐋𝐓𝐘 𝐌𝐄𝐄𝐓𝐈𝐍𝐆 𝐎𝐅 𝐒𝐎𝐂𝐈𝐀𝐋 𝐒𝐂𝐈𝐄𝐍𝐂𝐄𝐒</p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/8.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/569494329_1296180978976871_3424844640001877016_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/571149254_1296180588976910_5434232113709923251_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/571230328_1296181145643521_8596249742309702596_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/571270103_1296181015643534_2601656464475770158_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/571691434_1296181048976864_155222016132466464_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/571826099_1296180892310213_4480821809827309760_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/573047744_1296180898976879_5500683590417662593_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/573082709_1296181018976867_8078111414388163267_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/573280711_1296181042310198_2574724032952188291_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/581916037_1310276304234005_4415120182013659464_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/581931777_1310276230900679_6232870509367682268_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/581931860_1310276174234018_4997195379928022673_n%20%281%29.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/581931860_1310276174234018_4997195379928022673_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/581934403_1310276237567345_6723960836323386239_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/581935884_1310276270900675_7388639542615792454_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/582413262_1310276264234009_517476463526332798_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/588710942_1319811823280453_6064021781813543145_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/588902459_1319812276613741_3579885793561512791_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/588959203_1319812336613735_5569371409049206103_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/590237298_1319812303280405_18659044508602696_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.09%20AM%20%281%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.09%20AM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.10%20AM%20%281%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.10%20AM%20%282%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.10%20AM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.11%20AM%20%281%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-11-18%20at%2010.25.11%20AM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.52%20PM%20%282%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.53%20PM%20%282%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.53%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.54%20PM%20%281%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.54%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.55%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.56%20PM%20%281%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.56%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.57%20PM%20%282%29.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.57%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/WhatsApp%20Image%202026-12-16%20at%201.22.58%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/825351576_1092192467059342_5194703486806699235_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/825267328_1092192547059334_5295716481506723968_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty/825351191_1092192513726004_6393062400970718161_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2F3.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2F825267527_1092187890393133_3344648196751771011_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2F825351524_1092187893726466_628585167830976249_n.jpg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.42%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.42%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.44%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.44%20PM%20(2).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.44%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.45%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.45%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.46%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.46%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.47%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.47%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.48%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.48%20PM%20(2).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.48%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.49%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.49%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.50%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.50%20PM%20(2).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.50%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.51%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.51%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.52%20PM%20(1).jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
+      <div class="faculty-featured-card">
+        <div class="faculty-featured-card__image">
+          <img loading="lazy" src="images%20of%20faculty%2FWhatsApp%20Image%202026-12-16%20at%2011.05.52%20PM.jpeg" alt="Faculty Meeting">
+        </div>
+        <div class="faculty-featured-card__body">
+          <p></p>
+        </div>
+      </div>
     </div>
   </div>
 
